@@ -1,5 +1,5 @@
 (function(){
-  var A = window.AYFAR || {}, reduce = A.reduce, money = A.money;
+  var A = window.AYFAR || {}, reduce = A.reduce, money = A.money || String;  /* still works if site.js did not load */
   function lang(){ return document.documentElement.getAttribute('data-lang') || 'az'; }
 
   /* =================== MINI METRO GAME =================== */

@@ -593,8 +593,8 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .word span{--ox:0px;display:inline-block;background:linear-gradient(100deg,#fff 0%,#fff 22%,var(--g) 38%,var(--b) 52%,var(--p) 66%,#fff 82%,#fff 100%);background-size:calc(var(--ww) * 3) 100%;background-position:calc(var(--shift) - var(--ox)) 0;-webkit-background-clip:text;background-clip:text;color:transparent;transition:transform 1.1s cubic-bezier(.2,.9,.2,1.15),opacity .6s}
 /* hero intro: CSS only and transform only. Content that starts at opacity 0 does not count as painted,
    which held back Largest Contentful Paint until the animation ended; a slide keeps it visible from the first frame. */
-/* the box clips the letters sliding in; the padding keeps the tail of the "y" inside it */
-.word{overflow:hidden;padding-bottom:.2em;margin-bottom:.06em}
+/* the box clips the letters sliding in; the padding keeps the top of the "f" and the tail of the "y" inside it */
+.word{overflow:hidden;padding:.05em 0 .2em;margin:calc(22px - .05em) 0 .06em}
 .word span{animation:wordIn 1.1s cubic-bezier(.2,.9,.2,1.15) both}
 @keyframes wordIn{from{transform:translateY(110%) rotate(8deg)}}
 .word span:nth-child(2){animation-delay:.07s}.word span:nth-child(3){animation-delay:.14s}.word span:nth-child(4){animation-delay:.21s}.word span:nth-child(5){animation-delay:.28s}
@@ -753,7 +753,7 @@ section{padding:90px 0}
 /* gradient text is clipped to its box: give tails (ş, ç, ğ, y, q, p) room below the baseline */
 .contact h2{font-size:clamp(40px,8vw,112px);padding:.1em .08em .2em;margin:-.1em 0 0}
 .slide h3{padding-bottom:.14em;margin-bottom:-.14em}
-.word span{padding-bottom:.16em;margin-bottom:-.16em}
+.word span{padding:.05em 0 .16em;margin:-.05em 0 -.16em}
 
 /* id card photo */
 .idcard .photo{position:relative;aspect-ratio:1;border-radius:22px;padding:2px;margin-bottom:24px;background:linear-gradient(135deg,var(--g),var(--b) 55%,var(--p));box-shadow:0 24px 60px -24px rgba(52,245,176,.45)}
@@ -930,7 +930,7 @@ a.sc:hover .sc-go,a.sc:focus-visible .sc-go{color:var(--g)}
 .play-note{margin:14px 0 0;color:var(--soft);font-size:15px}
 .play-note a{color:var(--g)}
 </style>
-<script src="/assets/home.js?v=5a1091a538" defer></script>
+<script src="/assets/home.js?v=08d1506d0b" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://ayfar.dev/#ziya", "name": "Ziya Əzizov", "alternateName": ["ayfar", "Ziya Azizov", "Ziya Ezizov"], "url": "https://ayfar.dev/", "image": {"@type": "ImageObject", "url": "https://ayfar.dev/img/ziya-azizov-ayfar.jpg", "width": 900, "height": 900, "caption": "Ziya Azizov (ayfar), web developer and cybersecurity engineer, Baku", "creditText": "Ziya Əzizov", "creator": {"@id": "https://ayfar.dev/#ziya"}, "copyrightNotice": "© Ziya Əzizov"}, "telephone": "+994772172358", "email": "ziyaazizov9@gmail.com", "jobTitle": "AI Security Engineer and Web Developer", "address": {"@type": "PostalAddress", "addressLocality": "Bakı", "addressCountry": "AZ"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Azərbaycan Dövlət Neft və Sənaye Universiteti"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "Bakı Ali Neft Məktəbi"}, "knowsAbout": ["Programming", "Cybersecurity", "Artificial intelligence", "Websites", "Game development"], "sameAs": ["https://www.linkedin.com/in/ziyaazizov", "https://www.instagram.com/ayfar.web/", "https://www.facebook.com/profile.php?id=100081598819007", "https://www.youtube.com/@ayfarweb", "https://x.com/ayfar_web", "https://github.com/ziko-asm", "https://siloveu.itch.io"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ayfar", "url": "https://ayfar.dev/en/", "inLanguage": ["az", "en", "ru"], "publisher": {"@id": "https://ayfar.dev/#ziya"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://ayfar.dev/#ayfar", "name": "ayfar", "alternateName": "ayfar — veb sayt hazırlanması", "description": "Landing pages, company websites and online shops for businesses in Baku. Ziya Azizov.", "url": "https://ayfar.dev/en/", "logo": "https://ayfar.dev/img/icon-512.png", "image": "https://ayfar.dev/img/og/home.jpg", "telephone": "+994772172358", "email": "ziyaazizov9@gmail.com", "founder": {"@id": "https://ayfar.dev/#ziya"}, "areaServed": {"@type": "City", "name": "Bakı"}, "address": {"@type": "PostalAddress", "addressLocality": "Bakı", "addressCountry": "AZ"}, "knowsLanguage": ["az", "en", "ru"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Xidmətlər", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Landing page", "description": "Bir səhifəlik, sürətli sayt: biznesinizi, xidmətlərinizi və əlaqə məlumatlarınızı bir yerdə göstərir."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Biznes saytı", "description": "Çoxsəhifəli korporativ sayt: xidmətlər, işlərinizdən şəkillər, haqqınızda və əlaqə səhifələri."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Onlayn mağaza", "description": "Məhsul kataloqu, səbət və sifariş sistemi olan mağaza. Sifarişlər birbaşa WhatsApp-a gəlir."}}]}, "sameAs": ["https://www.instagram.com/ayfar.web/", "https://www.facebook.com/profile.php?id=100081598819007", "https://www.youtube.com/@ayfarweb", "https://x.com/ayfar_web", "https://www.linkedin.com/in/ziyaazizov", "https://github.com/ziko-asm"]}</script>

@@ -13,8 +13,8 @@
 .word span{--ox:0px;display:inline-block;background:linear-gradient(100deg,#fff 0%,#fff 22%,var(--g) 38%,var(--b) 52%,var(--p) 66%,#fff 82%,#fff 100%);background-size:calc(var(--ww) * 3) 100%;background-position:calc(var(--shift) - var(--ox)) 0;-webkit-background-clip:text;background-clip:text;color:transparent;transition:transform 1.1s cubic-bezier(.2,.9,.2,1.15),opacity .6s}
 /* hero intro: CSS only and transform only. Content that starts at opacity 0 does not count as painted,
    which held back Largest Contentful Paint until the animation ended; a slide keeps it visible from the first frame. */
-/* the box clips the letters sliding in; the padding keeps the tail of the "y" inside it */
-.word{overflow:hidden;padding-bottom:.2em;margin-bottom:.06em}
+/* the box clips the letters sliding in; the padding keeps the top of the "f" and the tail of the "y" inside it */
+.word{overflow:hidden;padding:.05em 0 .2em;margin:calc(22px - .05em) 0 .06em}
 .word span{animation:wordIn 1.1s cubic-bezier(.2,.9,.2,1.15) both}
 @keyframes wordIn{from{transform:translateY(110%) rotate(8deg)}}
 .word span:nth-child(2){animation-delay:.07s}.word span:nth-child(3){animation-delay:.14s}.word span:nth-child(4){animation-delay:.21s}.word span:nth-child(5){animation-delay:.28s}
@@ -173,7 +173,7 @@ section{padding:90px 0}
 /* gradient text is clipped to its box: give tails (ş, ç, ğ, y, q, p) room below the baseline */
 .contact h2{font-size:clamp(40px,8vw,112px);padding:.1em .08em .2em;margin:-.1em 0 0}
 .slide h3{padding-bottom:.14em;margin-bottom:-.14em}
-.word span{padding-bottom:.16em;margin-bottom:-.16em}
+.word span{padding:.05em 0 .16em;margin:-.05em 0 -.16em}
 
 /* id card photo */
 .idcard .photo{position:relative;aspect-ratio:1;border-radius:22px;padding:2px;margin-bottom:24px;background:linear-gradient(135deg,var(--g),var(--b) 55%,var(--p));box-shadow:0 24px 60px -24px rgba(52,245,176,.45)}
