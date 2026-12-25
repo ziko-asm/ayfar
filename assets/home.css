@@ -172,7 +172,7 @@ section{padding:90px 0}
 
 /* gradient text is clipped to its box: give tails (ş, ç, ğ, y, q, p) room below the baseline */
 .contact h2{font-size:clamp(40px,8vw,112px);padding:.1em .08em .2em;margin:-.1em 0 0}
-.slide h3{padding-bottom:.14em;margin-bottom:-.14em}
+.slide h3{padding:.18em 0 .14em;margin:-.18em 0 -.14em}  /* top: the dot of "İ" */
 .word span{padding:.05em 0 .16em;margin:-.05em 0 -.16em}
 
 /* id card photo */

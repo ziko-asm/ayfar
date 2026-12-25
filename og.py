@@ -184,6 +184,10 @@ def project(p):
     size = 72 if len(name) <= 14 else 54 if len(name) <= 22 else 44
     tf2 = font("Unbounded.ttf", size, 900)
     lines = wrap_text(name, tf2, 520, d)
+    while max(d.textlength(ln, font=tf2) for ln in lines) > 520:  # one long word: shrink it to fit beside the preview
+        size -= 4
+        tf2 = font("Unbounded.ttf", size, 900)
+        lines = wrap_text(name, tf2, 520, d)
     y = 196
     for ln in lines[:3]:
         gradient_text(im, (58, y), ln, tf2, "#ffffff", p["c1"])

@@ -21,9 +21,11 @@ Contact / Əlaqə: WhatsApp and phone +994772172358, e-mail ziyaazizov9@gmail.co
 - [AI-NIDS Robustness Lab](https://ayfar.dev/p/ai-nids-lab.html): A study of how easily neural network intrusion detectors are fooled when an attacker slightly reshapes their own traffic, with an interactive dashboard. Live: https://ai-nids-adversarial-benchmark-publi.vercel.app
 - [Agent Audit](https://ayfar.dev/p/agent-audit.html): A security audit service for companies' AI chatbots and agents: it runs real attacks and delivers a report with evidence and concrete fixes. Live: https://agent-audit-ten.vercel.app/
 - [SaytYoxla](https://ayfar.dev/p/saytyoxla.html): A free website check for small businesses in Azerbaijan. It explains the result in plain Azerbaijani, English or Russian with a 0–100 score and an A–F grade. Live: https://saytyoxla.vercel.app
+- [PHARMARIS](https://ayfar.dev/p/pharmaris.html): A 10-page website I built for PHARMARIS, a pharmaceutical company in Uzbekistan: a 3D capsule that changes as you scroll, a medicine catalogue and three languages. Live: https://pharmaris-v2.vercel.app/
 - [bathshop.az](https://ayfar.dev/p/bathshop.html): An online store for bathroom and heating equipment in Baku: water heaters, gas boilers and water pumps, with a cart and ordering. Live: https://bathshop-az-selling-site.vercel.app/
 - [Vertical lathe machining](https://ayfar.dev/p/mexaniki-emal.html): A website for engineer Telman Azizov's vertical lathe workshop in Baku, with a 3D gallery of real workshop photos that moves as you scroll and direct WhatsApp ordering. Live: https://mexaniki-emal.vercel.app/
 - [MANSIA](https://ayfar.dev/p/mansia.html): An online shop for MANSIA, a brand of natural handmade soaps inspired by saffron: the collection, gift boxes, the brand story and ordering through WhatsApp. Live: https://mansia.az/
+- [İnci Jewellery](https://ayfar.dev/p/inci-jewellery.html): An elegant showcase site for a gold jewellery shop: every piece has its photo, weight, carat and a WhatsApp button. The shop adds products itself. Live: https://inci-jewellery.vercel.app/
 
 ## Articles
 

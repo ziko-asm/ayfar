@@ -274,6 +274,30 @@ P = [
         note=None,
     ),
     dict(
+        slug="pharmaris", cat="web", status="on", c1="#2dd4bf", c2="#5b8cff",
+        name=("PHARMARIS", "PHARMARIS"),
+        url="https://pharmaris-v2.vercel.app/", show="pharmaris-v2.vercel.app",
+        tag=("Biznes saytı · 3D", "Business site · 3D"), go=("Sayta keç", "Open site"), media=("reel", 4),
+        metric=("3D", "canlı 3D: minlərlə hissəcikdən ibarət kapsul səhifəni sürüşdürdükcə yeni formalara düşür.",
+                "live 3D: a capsule made of thousands of particles takes new shapes as you scroll."),
+        summary=("Özbəkistanın əczaçılıq şirkəti PHARMARIS üçün hazırladığım 10 səhifəlik sayt: scroll etdikcə dəyişən 3D kapsul, dərman kataloqu və üç dil.",
+                 "A 10-page website I built for PHARMARIS, a pharmaceutical company in Uzbekistan: a 3D capsule that changes as you scroll, a medicine catalogue and three languages."),
+        body=(["PHARMARIS Özbəkistanda fəaliyyət göstərən əczaçılıq şirkətidir: 4 ölkədən 5 istehsalçının dərman və qida əlavələrini bazara çıxarır.",
+               "Ana səhifənin mərkəzində minlərlə hissəcikdən yığılmış 3D kapsul durur. Səhifəni sürüşdürdükcə hissəciklər dağılıb yeni formalara yığılır və şirkətin hekayəsini danışır.",
+               "Kataloqda 12 məhsul 4 sahə üzrə bölünüb. Hər məhsulun öz səhifəsi və yüklənə bilən təlimatı var. Həkimlər, tərəfdaşlar, xəbərlər və vakansiyalar üçün ayrıca səhifələr hazırlanıb."],
+              ["PHARMARIS is a pharmaceutical company in Uzbekistan that brings medicines and supplements from 5 manufacturers in 4 countries to the market.",
+               "The centrepiece of the home page is a 3D capsule made of thousands of particles. As you scroll, they scatter and gather into new shapes that tell the company's story.",
+               "The catalogue sorts 12 products into 4 areas. Each product has its own page and a leaflet to download. There are separate pages for doctors, partners, news and careers."]),
+        bullets=(["<b>3D səhnə:</b> brauzerdə real vaxtda çəkilir, video deyil.",
+               "<b>Kataloq:</b> 12 məhsul, 4 sahə, hər biri üçün PDF təlimat.",
+               "<b>Dillər:</b> özbək, rus, ingilis."],
+                 ["<b>3D scene:</b> drawn in real time in the browser, not a video.",
+               "<b>Catalogue:</b> 12 products in 4 areas, each with a PDF leaflet.",
+               "<b>Languages:</b> Uzbek, Russian, English."]),
+        chips=["Three.js", "WebGL", "UZ · RU · EN", "Vercel"],
+        github=None, note=None,
+    ),
+    dict(
         slug="bathshop", cat="web", status="on", c1="#ffc94d", c2="#5b8cff",
         name=("bathshop.az", "bathshop.az"),
         url="https://bathshop-az-selling-site.vercel.app/", show="bathshop-az-selling-site.vercel.app",
@@ -341,13 +365,37 @@ P = [
                   "<b>Brand story:</b> from the saffron field to the soap, told as a timeline."]),
         chips=["HTML · CSS · JS", "WhatsApp sifariş", "Mobil uyğun", ".az domen"],
         github=None, note=None,
-    )
+    ),
+    dict(
+        slug="inci-jewellery", cat="web", status="on", c1="#f0c75e", c2="#ff9d6c",
+        name=("İnci Jewellery", "İnci Jewellery"),
+        url="https://inci-jewellery.vercel.app/", show="inci-jewellery.vercel.app",
+        tag=("Vitrin saytı · Zərgərlik", "Showcase · Jewellery"), go=("Sayta keç", "Open site"), media=("reel", 3),
+        metric=("1 klik", "ilə müştəri seçdiyi məhsulu WhatsApp-da soruşur, mesaj hazır yazılır.",
+                "is all it takes to ask about a piece on WhatsApp: the message is already written."),
+        summary=("Qızıl zinət əşyaları mağazası üçün zərif vitrin saytı: hər məhsulun şəkli, çəkisi, əyarı və WhatsApp düyməsi. Məhsulları mağaza özü əlavə edir.",
+                 "An elegant showcase site for a gold jewellery shop: every piece has its photo, weight, carat and a WhatsApp button. The shop adds products itself."),
+        body=(["İnci Jewellery qızıl zinət əşyaları mağazasıdır. Sayt telefon üçün düşünülüb: tünd fon, qızılı çərçivələr və iri şəkillər diqqəti yalnız məhsula yönəldir.",
+               "Hər məhsulun altında çəkisi, əyarı, istehsal ölkəsi və varsa qiyməti yazılır. \"Bu məhsulu soruş\" düyməsi məhsulun adı yazılmış hazır mesajla WhatsApp-ı açır.",
+               "Mağazanın öz admin paneli var: telefondan şəkil və ya video seçib məhsul əlavə etmək, qiyməti dəyişmək və silmək olur. Bunun üçün proqramçıya ehtiyac yoxdur."],
+              ["İnci Jewellery is a gold jewellery shop. The site is designed for phones: a dark background, golden frames and large photos keep all attention on the pieces.",
+               "Under each piece are its weight, carat, country of origin and, where given, the price. The \"Ask about this item\" button opens WhatsApp with a message that already names the piece.",
+               "The shop has its own admin panel: pick a photo or video on the phone, add a product, change its price or remove it. No developer is needed."]),
+        bullets=(["<b>Admin panel:</b> məhsul, şəkil, video və qiymət telefondan idarə olunur.",
+               "<b>WhatsApp sifarişi:</b> hər məhsul üçün hazır mesaj.",
+               "<b>Dizayn:</b> tünd fon, qızılı detallar, iri şəkillər."],
+                 ["<b>Admin panel:</b> products, photos, videos and prices are managed from a phone.",
+               "<b>WhatsApp ordering:</b> a ready-made message for every piece.",
+               "<b>Design:</b> dark background, golden details, large photos."]),
+        chips=["HTML · CSS · JS", "Admin panel", "WhatsApp sifariş", "Vercel"],
+        github=None, note=None,
+    ),
 ]
 
 E = html.escape
 
 # Metric values and chips written in Azerbaijani get their own English text; Russian comes from ru.py.
-LOCAL_EN = {"₼ 2 mlrd": "₼ 2 bn", "30 san": "30 sec", "3 dil": "3 languages", "11 növ": "11 kinds",
+LOCAL_EN = {"₼ 2 mlrd": "₼ 2 bn", "30 san": "30 sec", "1 klik": "1 click", "3 dil": "3 languages", "11 növ": "11 kinds",
             "WhatsApp sifariş": "WhatsApp orders", "Mobil uyğun": "Mobile-friendly", "3D qalereya": "3D gallery", ".az domen": ".az domain",
             "Karusel torna emalı sexi": "Vertical lathe workshop", "Telman Əzizov": "Telman Azizov",
             "Kamal": "Kamal", "Baxtiyar": "Bakhtiyar"}
@@ -607,7 +655,8 @@ def reel_srcset(base, i):
 HERO_SIZES = "min(1170px, calc(100vw - 34px))"
 
 IMG_SLUG = {"provguard": "provguard", "prompt-injection-detector": "detector", "graphguard-iot": "graphguard",
-            "agent-audit": "agentaudit", "bathshop": "bathshop", "mexaniki-emal": "mexaniki", "mansia": "mansia"}
+            "agent-audit": "agentaudit", "bathshop": "bathshop", "mexaniki-emal": "mexaniki", "mansia": "mansia",
+            "pharmaris": "pharmaris", "inci-jewellery": "inci"}
 
 
 def media_fixed(p, badges=True, sizes="(min-width: 900px) 560px, 100vw", hero=False):
@@ -922,7 +971,7 @@ def build_index():
         <a class="slide-media tiltable" data-tilt="5" tabindex="-1" href="{LP()}/p/{p['slug']}.html" data-nav aria-label="{E(X(*p['name']))}">{media_fixed(p, sizes="(min-width: 900px) 620px, calc(100vw - 54px)")}</a>
         <div class="slide-body">
           <div class="slide-idx"><b>{i + 1:02d}</b> / {n:02d} · {T(*CATS[p['cat']])}</div>
-          <h3{' class="long"' if max(len(w) for n in p['name'] for w in n.split()) >= 10 or max(len(n) for n in p['name']) > 18 else ''}>{T(*p['name'])}</h3>
+          <h3{' class="long"' if max(len(w) + 2 * w.isupper() for n in p['name'] for w in n.split()) >= 11 or max(len(w) for n in p['name'] for w in n.split()) >= 10 or max(len(n) for n in p['name']) > 18 else ''}>{T(*p['name'])}</h3>
           <div class="url">{E(p['show'])}</div>
           {T(p['summary'][0], p['summary'][1], 'p', 'sum')}
           <div class="metric"><div class="v">{L(p['metric'][0])}</div>{T(p['metric'][1], p['metric'][2], 'div', 'd')}</div>
@@ -995,8 +1044,8 @@ def build_index():
   </div>
 
   <div class="marquee" aria-hidden="true"><div class="tilt">
-    <div class="mq"><span class="f">METRO TYCOON</span><span class="x">✦</span><span>PROVGUARD</span><span class="x">✦</span><span class="s">BATHSHOP.AZ</span><span class="x">✦</span><span>GRAPHGUARD</span><span class="x">✦</span><span class="f">MANSIA</span><span class="x">✦</span><span>AGENT AUDIT</span><span class="x">✦</span><span class="s">SAYTYOXLA</span><span class="x">✦</span><span class="f">METRO TYCOON</span><span class="x">✦</span><span>PROVGUARD</span><span class="x">✦</span><span class="s">BATHSHOP.AZ</span><span class="x">✦</span><span>GRAPHGUARD</span><span class="x">✦</span><span class="f">MANSIA</span><span class="x">✦</span><span>AGENT AUDIT</span><span class="x">✦</span><span class="s">SAYTYOXLA</span><span class="x">✦</span></div>
-    <div class="mq rev"><span>KARUSEL TORNA</span><span class="x">●</span><span class="s">AI-NIDS LAB</span><span class="x">●</span><span>PROMPT INJECTION</span><span class="x">●</span><span class="f">AYFAR</span><span class="x">●</span><span>KARUSEL TORNA</span><span class="x">●</span><span class="s">AI-NIDS LAB</span><span class="x">●</span><span>PROMPT INJECTION</span><span class="x">●</span><span class="f">AYFAR</span><span class="x">●</span></div>
+    <div class="mq"><span class="f">METRO TYCOON</span><span class="x">✦</span><span>PROVGUARD</span><span class="x">✦</span><span class="s">PHARMARIS</span><span class="x">✦</span><span>BATHSHOP.AZ</span><span class="x">✦</span><span>GRAPHGUARD</span><span class="x">✦</span><span class="f">MANSIA</span><span class="x">✦</span><span>AGENT AUDIT</span><span class="x">✦</span><span class="s">SAYTYOXLA</span><span class="x">✦</span><span class="f">METRO TYCOON</span><span class="x">✦</span><span>PROVGUARD</span><span class="x">✦</span><span class="s">PHARMARIS</span><span class="x">✦</span><span>BATHSHOP.AZ</span><span class="x">✦</span><span>GRAPHGUARD</span><span class="x">✦</span><span class="f">MANSIA</span><span class="x">✦</span><span>AGENT AUDIT</span><span class="x">✦</span><span class="s">SAYTYOXLA</span><span class="x">✦</span></div>
+    <div class="mq rev"><span>KARUSEL TORNA</span><span class="x">●</span><span class="s">İNCİ JEWELLERY</span><span class="x">●</span><span>AI-NIDS LAB</span><span class="x">●</span><span>PROMPT INJECTION</span><span class="x">●</span><span class="f">AYFAR</span><span class="x">●</span><span>KARUSEL TORNA</span><span class="x">●</span><span class="s">İNCİ JEWELLERY</span><span class="x">●</span><span>AI-NIDS LAB</span><span class="x">●</span><span>PROMPT INJECTION</span><span class="x">●</span><span class="f">AYFAR</span><span class="x">●</span></div>
   </div></div>
 
   <section id="projects" class="hs" >

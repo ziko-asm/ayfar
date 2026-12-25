@@ -11,6 +11,8 @@ const SITES = [
   ["agentaudit", "https://agent-audit-ten.vercel.app/", 2500, [0, 760, 1520]],
   ["bathshop", "https://bathshop-az-selling-site.vercel.app/", 4000, [0, 520, 1300]],
   ["mexaniki", "https://mexaniki-emal.vercel.app/", 9000, [0, 800, 1700]],
+  ["pharmaris", "https://pharmaris-v2.vercel.app/", 6000, [0, 1972, 5920, 7600]],
+  ["inci", "https://inci-jewellery.vercel.app/", 6000, [0, 1040, 6750]],
 ];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

@@ -572,9 +572,11 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .pc-ai-nids-lab{--c1:#ff7a45;--c2:#34f5b0}
 .pc-agent-audit{--c1:#5b8cff;--c2:#ff4fd8}
 .pc-saytyoxla{--c1:#34f5b0;--c2:#5b8cff}
+.pc-pharmaris{--c1:#2dd4bf;--c2:#5b8cff}
 .pc-bathshop{--c1:#ffc94d;--c2:#5b8cff}
 .pc-mexaniki-emal{--c1:#ffc94d;--c2:#ff7a45}
 .pc-mansia{--c1:#c084fc;--c2:#ffc94d}
+.pc-inci-jewellery{--c1:#f0c75e;--c2:#ff9d6c}
 .pc-article{--c1:#34f5b0;--c2:#5b8cff}
 </style>
 <script src="/assets/site.js?v=dd291c4bb3" defer></script>
@@ -584,7 +586,7 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .p-hero{padding-top:120px;padding-bottom:40px}
 .back{display:inline-flex;align-items:center;min-height:32px;gap:8px;font:600 13px var(--mono);color:var(--muted);text-decoration:none;margin-bottom:28px;transition:color .2s,transform .3s}
 @media (hover:hover){.back:hover{color:var(--text);transform:translateX(-4px)}}
-.p-tags{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.p-tags{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:30px}
 .p-num{font:600 12px var(--mono);color:var(--dim);margin-left:6px}
 .p-hero h1{font:900 clamp(40px,8vw,110px)/.95 var(--display);letter-spacing:-.05em;margin:0 0 20px;max-width:16ch;background:linear-gradient(100deg,#fff 30%,var(--c1) 70%,var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .p-lead{font-size:clamp(17px,1.9vw,21px);color:var(--soft);max-width:62ch;margin:0 0 28px}
@@ -622,8 +624,8 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .p-next .next b{background:linear-gradient(100deg,#fff 20%,var(--c1) 60%,var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* gradient text is clipped to its box: give tails (ş, ç, ğ, y, q, p) room below the baseline */
-.p-hero h1{padding-bottom:.14em;margin-bottom:calc(20px - .14em)}
-.p-next b{padding-bottom:.14em;margin-bottom:-.14em}
+.p-hero h1{padding:.18em 0 .14em;margin:-.18em 0 calc(20px - .14em)}  /* top: the dot of "İ" */
+.p-next b{padding:.18em 0 .14em;margin:-.18em 0 -.14em}
 
 /* project page title: same vivid, shimmering treatment as on the home page */
 .p-hero h1{background:linear-gradient(90deg,var(--c1) 0%,#fff 28%,var(--c2) 60%,var(--c1) 100%);background-size:220% 100%;
@@ -719,7 +721,7 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 <main id="main">
   <section class="p-hero wrap">
     <a class="back" href="/ru/#projects" data-nav>← <span>Все проекты</span></a>
-    <div class="p-tags reveal-hero"><span class="tag service"><span>Бесплатный инструмент</span></span><span class="tag on"><span>работает</span></span><span class="p-num">07 / 10</span></div>
+    <div class="p-tags reveal-hero"><span class="tag service"><span>Бесплатный инструмент</span></span><span class="tag on"><span>работает</span></span><span class="p-num">07 / 12</span></div>
     <h1 class="reveal-hero d1"><span>SaytYoxla</span></h1>
     <p class="p-lead reveal-hero d2">Бесплатная проверка сайтов для малого бизнеса в Азербайджане. Объясняет результат простыми словами на русском, азербайджанском или английском, с баллом 0–100 и оценкой от A до F.</p>
     <div class="p-cta reveal-hero d3">
@@ -757,7 +759,7 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 
   <section class="wrap p-next">
     <a class="prev" href="agent-audit.html" data-nav><small>← <span>Назад</span></small><b><span>Agent Audit</span></b></a>
-    <a class="next pc-bathshop" href="bathshop.html" data-nav><small><span>Следующий проект</span> →</small><b><span>bathshop.az</span></b></a>
+    <a class="next pc-pharmaris" href="pharmaris.html" data-nav><small><span>Следующий проект</span> →</small><b><span>PHARMARIS</span></b></a>
   </section>
 </main>
 <footer><div class="wrap">© <span data-year>2026</span> ayfar · <span>Зия Азизов</span> · <a href="tel:+994772172358">+994 77 217 23 58</a> · <span>Сделано в Баку</span> · <button type="button" class="still-btn" data-still aria-pressed="false"><span>Остановить анимацию</span></button></div></footer>
