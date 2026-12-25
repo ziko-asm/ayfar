@@ -128,6 +128,7 @@ html[data-lang="ru"] .lang .pill{transform:translateX(200%)}
 .hud .cash{color:var(--y);font-size:14px}
 .hud .spd{color:var(--g)}
 .metro .title{position:absolute;left:20px;top:66px;z-index:3;font:900 clamp(26px,4vw,52px)/.9 var(--display);letter-spacing:-.04em;color:#fff;text-shadow:0 0 30px rgba(229,57,74,.6)}
+@media (max-width:520px){.metro .title{font-size:16px;top:60px}}
 .metro .title small{display:block;font:600 10px var(--mono);letter-spacing:.25em;color:#ff8a95;margin-bottom:8px;text-shadow:none}
 .pop-cash{position:absolute;z-index:3;font:700 14px var(--mono);color:var(--y);pointer-events:none;animation:up 1.2s ease-out forwards}
 @keyframes up{to{transform:translateY(-50px);opacity:0}}
@@ -236,6 +237,7 @@ main:focus{outline:none}
 .nf{min-height:80vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:60px}
 .nf-code{font:900 clamp(110px,26vw,300px)/.85 var(--display);letter-spacing:-.06em;background:linear-gradient(120deg,var(--g),var(--b),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
 .nf h1{font:900 clamp(30px,5vw,60px)/1.05 var(--display);letter-spacing:-.04em;margin:18px 0 14px}
+.nf h1{text-wrap:balance}
 .nf p{color:var(--soft);font-size:18px;max-width:52ch;margin:0 0 28px}
 .nf-go{display:flex;flex-wrap:wrap;gap:12px}
 

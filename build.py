@@ -20,7 +20,7 @@ def R(en):
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://ayfar.dev"
 CANON = SITE  # ayfar.dev since 2026-11-06; ayfar.vercel.app redirects here
-V = "49"  # cache-busting for images (scripts and fonts carry their own content hash)
+V = "50"  # cache-busting for images (scripts and fonts carry their own content hash)
 
 # Contact
 PHONE = "+994772172358"
@@ -159,13 +159,13 @@ P = [
         tag=("Tədqiqat · Benchmark", "Research · Benchmark"), go=("Sayta keç", "Open site"), media=("reel", 3),
         metric=("0.97→0.54", "Transformerin F1-i öz datasetində 0.97-dir, başqa datasetdə 0.54-ə düşür.",
                 "Transformer F1 on its own dataset vs. on the other one."),
-        summary=("Prompt injection detektorlarının həqiqətən nə qədər etibarlı olduğunu ölçən tədqiqat. Beş növ detektor iki açıq datasetdə öyrədilib və bir-birinin datasetində yoxlanılıb.",
+        summary=("Prompt injection detektorlarının həqiqətən nə qədər etibarlı olduğunu ölçən tədqiqat. Beş növ detektor iki açıq datasetdə öyrədilib, sonra hər biri o biri datasetdə də yoxlanılıb.",
                  "A study of how reliable prompt injection detectors really are. Five kinds of detector were trained on two public datasets and tested on each other's data."),
         body=(["Bir çox şirkət AI chatbotunu qorumaq üçün \"zərərli mətni tanıyan\" detektorlardan istifadə edir. Bu tədqiqat həmin detektorların data dəyişəndə nə qədər etibarlı qaldığını yoxlayır.",
-               "Beş növ detektor sınanıb: açar söz qaydası, TF-IDF + logistik reqressiya, fine-tune olunmuş çoxdilli DistilBERT transformer, kaskad sistem və lokal Llama 3.2 3B və Llama 3.1 8B modelləri (LLM hakim). Hamısı iki açıq datasetdə (deepset və jackhhao) öyrədilib və bir-birinin datasetində test olunub.",
+               "Beş növ detektor sınanıb: açar söz qaydası, TF-IDF + logistik reqressiya, fine-tune olunmuş çoxdilli DistilBERT transformer, kaskad sistem və lokal Llama 3.2 3B və Llama 3.1 8B modelləri (LLM hakim). Öyrədilən detektorlar iki açıq datasetdən (deepset və jackhhao) birində öyrədilib, o birində test olunub; Llama modelləri isə heç öyrədilmədən sınanıb.",
                "Nəticə: eyni datasetdə 0.96–0.98 F1 göstərən detektor digər datasetdə ya hücumların çoxunu buraxır, ya da zərərsiz mətnlərin 97%-nə qədərini bloklayır. Sayt bütün nəticələri interaktiv qrafiklər, sürət-dəqiqlik müqayisəsi və tam cədvəllə göstərir."],
               ["Many companies protect their AI chatbots with detectors that try to recognise malicious text. This study checks how reliable those detectors stay when the data changes.",
-               "Five kinds of detector were tested: a keyword rule, TF-IDF + logistic regression, a fine-tuned multilingual DistilBERT transformer, a cascade, and local Llama 3.2 3B and Llama 3.1 8B models as LLM judges. All were trained on two public datasets (deepset and jackhhao) and tested on each other's data.",
+               "Five kinds of detector were tested: a keyword rule, TF-IDF + logistic regression, a fine-tuned multilingual DistilBERT transformer, a cascade, and local Llama 3.2 3B and Llama 3.1 8B models as LLM judges. The trained detectors learned on one of two public datasets (deepset and jackhhao) and were tested on the other; the Llama models were used with no training.",
                "The result: a detector that scores 0.96–0.98 F1 on its own dataset either misses most attacks on the other one or blocks up to 97% of harmless text. The site shows every result with interactive charts, a speed-vs-accuracy plot and the full table."]),
         bullets=(["<b>İki datasetdə birgə öyrətmək</b> boşluğun çoxunu bağlayır.",
                   "<b>Llama 3.1 8B</b> heç öyrədilmədən jackhhao-da 0.947 F1 alır, amma transformerdən 2100 dəfə yavaşdır.",
@@ -304,16 +304,16 @@ P = [
         summary=("Mühəndis Telman Əzizovun Bakıdakı karusel torna emalı sexi üçün sayt: sürüşdürdükcə 3D dönən iş şəkilləri qalereyası və birbaşa WhatsApp sifarişi.",
                  "A website for engineer Telman Azizov's vertical lathe workshop in Baku, with a 3D gallery of real workshop photos that moves as you scroll and direct WhatsApp ordering."),
         body=(["Bu sayt mühəndis Telman Əzizovun Bakıdakı karusel torna emalı sexi üçün hazırlanıb. Sex diametri 1750 mm-ə qədər olan iri sənaye detallarını emal edir: flanslar, halqalar, reduktor və nasos gövdələri, barabanlar, çarx gövdələri, plitələr və çertyoj üzrə işlər.",
-               "Saytda texniki çertyoj üslubunda dizayn, sürüşdürdükcə bir sətirdə keçən və 3D dönən real istehsalat şəkilləri qalereyası, hər xidmət üçün ayrıca səhifə, ünvan, xəritə və birbaşa WhatsApp sifarişi var. Google axtarışı üçün optimallaşdırılıb."],
+               "Dizayn tünd fonda, narıncı vurğularla, iri və aydın başlıqlarla qurulub. Səhifəni sürüşdürdükcə real istehsalat şəkilləri bir sətirdə keçir və 3D dönür. Saytda sifariş qaydası, tez-tez verilən suallar, ünvan, birbaşa zəng və WhatsApp düymələri var. Google axtarışı üçün optimallaşdırılıb."],
               ["This site was built for engineer Telman Azizov's vertical lathe (carousel) workshop in Baku. The workshop machines large industrial parts up to 1,750 mm in diameter: flanges, rings, gearbox and pump housings, drums, wheel bodies, plates and parts made from drawings.",
-               "It has a technical-drawing look, a gallery of real workshop photos that slides sideways in 3D as you scroll, a page for each service, address and map, and direct WhatsApp ordering. It is optimised for Google search."]),
+               "The design is dark with orange accents and large, clear headings. As you scroll, real workshop photos slide sideways and turn in 3D. There is a guide to ordering, answers to common questions, the address, and buttons to call or message on WhatsApp. It is optimised for Google search."]),
         bullets=(["<b>3D qalereya:</b> səhifəni sürüşdürdükcə iş şəkilləri bir sətirdə keçir və dönür.",
-                  "<b>Görülən işlər:</b> 10 real istehsalat şəkli, böyüdülə bilən.",
+                  "<b>Görülən işlər:</b> 9 real istehsalat şəkli, böyüdülə bilən.",
                   "<b>Dillər:</b> Azərbaycan, rus, ingilis."],
                  ["<b>3D gallery:</b> as you scroll, the workshop photos move along one row and turn.",
-                  "<b>Past work:</b> 10 real workshop photos you can zoom.",
+                  "<b>Past work:</b> 9 real workshop photos you can zoom.",
                   "<b>Languages:</b> Azerbaijani, Russian, English."]),
-        chips=["3D model", "SEO", "WhatsApp", "AZ · RU · EN"],
+        chips=["3D qalereya", "SEO", "WhatsApp", "AZ · RU · EN"],
         github=None, note=None,
     ),
     dict(
@@ -348,8 +348,9 @@ E = html.escape
 
 # Metric values and chips written in Azerbaijani get their own English text; Russian comes from ru.py.
 LOCAL_EN = {"₼ 2 mlrd": "₼ 2 bn", "30 san": "30 sec", "3 dil": "3 languages", "11 növ": "11 kinds",
-            "WhatsApp sifariş": "WhatsApp orders", "Mobil uyğun": "Mobile-friendly", ".az domen": ".az domain",
-            "Karusel torna emalı sexi": "Vertical lathe workshop", "Telman Əzizov": "Telman Azizov"}
+            "WhatsApp sifariş": "WhatsApp orders", "Mobil uyğun": "Mobile-friendly", "3D qalereya": "3D gallery", ".az domen": ".az domain",
+            "Karusel torna emalı sexi": "Vertical lathe workshop", "Telman Əzizov": "Telman Azizov",
+            "Kamal": "Kamal", "Baxtiyar": "Bakhtiyar"}
 
 
 # Each language is its own set of pages: Azerbaijani at the root, English under /en/, Russian under /ru/.
@@ -564,7 +565,7 @@ SKILLS = ["Python", "JavaScript", "HTML5 · CSS", "Canvas", "PyTorch", "FastAPI"
 
 
 def footer():
-    return f"""<footer><div class="wrap">© 2026 ayfar · {T("Ziya Əzizov", "Ziya Azizov")} · <a href="tel:{PHONE}">{PHONE_SHOW}</a> · {T("Bakıda hazırlanıb", "Made in Baku")} · <button type="button" class="still-btn" data-still aria-pressed="false">{T("Animasiyaları dayandır", "Pause animations")}</button></div></footer>"""
+    return f"""<footer><div class="wrap">© <span data-year>2026</span> ayfar · {T("Ziya Əzizov", "Ziya Azizov")} · <a href="tel:{PHONE}">{PHONE_SHOW}</a> · {T("Bakıda hazırlanıb", "Made in Baku")} · <button type="button" class="still-btn" data-still aria-pressed="false">{T("Animasiyaları dayandır", "Pause animations")}</button></div></footer>"""
 
 
 def scene(kind):
@@ -633,7 +634,7 @@ def media_fixed(p, badges=True, sizes="(min-width: 900px) 560px, 100vw", hero=Fa
 
 
 FAQ = [('Ayfar kimdir?', 'Who is ayfar?', 'Ayfar — Ziya Əzizovun internetdəki ləqəbidir. Ziya Bakıdan olan proqramlaşdırma, kibertəhlükəsizlik və süni intellekt mühəndisidir; saytlar, oyunlar və tədqiqat layihələri hazırlayır.', 'Ayfar is the online name of Ziya Azizov, a programming, cybersecurity and AI engineer from Baku who builds websites, games and research projects.'), ('Ziya Əzizov nə ilə məşğuldur?', 'What does Ziya Azizov do?', 'Kibertəhlükəsizlik və süni intellekt üzrə tədqiqatlar aparır (ProvGuard, Prompt Injection Detector Benchmark, GraphGuard IoT), bizneslər üçün saytlar (bathshop.az, karusel torna emalı) və oyunlar (Metro Tycoon) hazırlayır.', 'He does cybersecurity and AI research (ProvGuard, Prompt Injection Detector Benchmark, GraphGuard IoT) and builds business websites (bathshop.az, a lathe workshop site) and games (Metro Tycoon).'), ('Ziya Əzizov harada təhsil alıb?', 'Where did Ziya Azizov study?', 'Bakalavr təhsilini ADNSU-da Mexatronika və Robototexnika üzrə alıb. Hazırda Bakı Ali Neft Məktəbində (BHOS) texniki sistemlərdə idarəetmə üzrə magistraturada oxuyur.', "He holds a bachelor's in Mechatronics and Robotics from ASOIU and is now a master's student in control in technical systems at Baku Higher Oil School (BHOS)."), ('Ziya Əzizovla necə əlaqə saxlamaq olar?', 'How can I contact Ziya Azizov?', 'WhatsApp və ya zəng (+994 77 217 23 58), e-poçt (ziyaazizov9@gmail.com), Instagram (@ayfar.web), Facebook, LinkedIn və ya GitHub vasitəsilə əlaqə saxlaya bilərsiniz.', 'By WhatsApp or phone (+994 77 217 23 58), e-mail (ziyaazizov9@gmail.com), Instagram (@ayfar.web), Facebook, LinkedIn or GitHub.'),
-       ('ayfar Ayfar Otomotiv ilə eyni şirkətdir?', 'Is ayfar the same as Ayfar Otomotiv?', 'Xeyr. ayfar — bakılı mühəndis Ziya Əzizovun şəxsi brendidir: saytlar, oyunlar və kibertəhlükəsizlik layihələri. Türkiyədəki avtomobil hissələri istehsalçısı Ayfar Otomotiv ilə heç bir əlaqəsi yoxdur.', 'No. ayfar is the personal brand of Ziya Azizov, an engineer from Baku who builds websites, games and cybersecurity projects. It has no connection to Ayfar Otomotiv, the Turkish auto parts manufacturer.'),
+       ('Bu sayt Ayfar Otomotiv şirkətinə aiddir?', 'Is ayfar the same as Ayfar Otomotiv?', 'Xeyr. Ayfar — bakılı mühəndis Ziya Əzizovun şəxsi brendidir: saytlar, oyunlar və kibertəhlükəsizlik layihələri. Türkiyədəki avtomobil hissələri istehsalçısı Ayfar Otomotiv ilə heç bir əlaqəsi yoxdur.', 'No. ayfar is the personal brand of Ziya Azizov, an engineer from Baku who builds websites, games and cybersecurity projects. It has no connection to Ayfar Otomotiv, the Turkish auto parts manufacturer.'),
        ('Ziya Əzizovdan sayt sifariş etmək olar?', 'Can I order a website from Ziya Azizov?', 'Bəli. Landing page, biznes saytı və onlayn mağaza hazırlayır. WhatsApp-a (+994 77 217 23 58) yazın, pulsuz qiymət təklifi göndərsin.', 'Yes. He builds landing pages, business websites and online shops. Message him on WhatsApp (+994 77 217 23 58) for a free quote.'),
        ('Bakıda sayt sifarişi necə verilir?', 'How do I order a website in Baku?', 'WhatsApp-a (+994 77 217 23 58) biznesinizi və nə istədiyinizi qısaca yazın. Ziya pulsuz plan, müddət və qiymət təklifi göndərir, saytı hazırlayır, domen və hostinqi qurur. Sonra sayt Google-da görünməyə başlayır.', 'Message +994 77 217 23 58 on WhatsApp with a few words about your business and what you need. Ziya sends a free plan, timeline and price, builds the site and sets up the domain and hosting. Then the site starts showing up on Google.')]
 
@@ -685,7 +686,7 @@ def schema():
     return "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (person, site, service, faqp))
 
 
-LASTMOD = "2026-11-21"  # bump when content changes
+LASTMOD = "2026-12-25"  # bump when content changes
 
 
 def llms_txt():
@@ -1067,7 +1068,7 @@ def build_index():
           <a class="btn primary magnet" href="{wa_order()}" target="_blank" rel="noopener">{WA_SVG}<span>WhatsApp</span></a>
           <a class="btn magnet" href="tel:{PHONE}">📞 <span>{PHONE_SHOW}</span></a>
           <button type="button" class="btn magnet" data-msg-open>✉ {T("Saytdan mesaj yaz", "Send a message")}</button>
-          <a class="btn magnet" href="mailto:{EMAIL}">✉ E-mail</a>
+          <a class="btn magnet" href="mailto:{EMAIL}">✉ <span>E-mail</span></a>
           <a class="btn magnet" href="https://www.linkedin.com/in/ziyaazizov" target="_blank" rel="noopener">LinkedIn <span class="arr">→</span></a>
           <a class="btn magnet" href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram <span class="arr">→</span></a>
           <a class="btn magnet" href="{FACEBOOK}" target="_blank" rel="noopener">Facebook <span class="arr">→</span></a>
@@ -1248,8 +1249,8 @@ def build_404():
       <a class="btn magnet" href="{wa_order()}" target="_blank" rel="noopener">{WA_SVG}<span>WhatsApp</span></a>
     </div>
     <div class="nf-langs">
-      <p lang="en">This page doesn't exist or has moved. <a href="/en/">Go to the English home page →</a></p>
-      <p lang="ru">Такой страницы нет или она переехала. <a href="/ru/">Перейти на главную на русском →</a></p>
+      <p lang="en">This page doesn't exist or has moved. <a href="/en/">Go to the English home page\u00a0→</a></p>
+      <p lang="ru">Такой страницы нет или она переехала. <a href="/ru/">Перейти на главную на русском\u00a0→</a></p>
     </div>
   </section>
 </main>

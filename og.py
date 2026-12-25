@@ -175,7 +175,7 @@ def project(p):
     paste_shadow(im, obj, (600, 120), angle=-4)
     d = ImageDraw.Draw(im)
     brand(d)
-    tag = p["tag"][0].upper()
+    tag = p["tag"][0].replace("i", "İ").upper()  # Azerbaijani: i -> İ
     tf = font("JetBrainsMono.ttf", 18, 700)
     tw = d.textlength(tag, font=tf)
     d.rounded_rectangle((60, 130, 60 + tw + 32, 168), 19, outline=hexrgb(p["c1"]), width=2)

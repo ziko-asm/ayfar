@@ -372,6 +372,7 @@ html[data-lang="ru"] .lang .pill{transform:translateX(200%)}
 .hud .cash{color:var(--y);font-size:14px}
 .hud .spd{color:var(--g)}
 .metro .title{position:absolute;left:20px;top:66px;z-index:3;font:900 clamp(26px,4vw,52px)/.9 var(--display);letter-spacing:-.04em;color:#fff;text-shadow:0 0 30px rgba(229,57,74,.6)}
+@media (max-width:520px){.metro .title{font-size:16px;top:60px}}
 .metro .title small{display:block;font:600 10px var(--mono);letter-spacing:.25em;color:#ff8a95;margin-bottom:8px;text-shadow:none}
 .pop-cash{position:absolute;z-index:3;font:700 14px var(--mono);color:var(--y);pointer-events:none;animation:up 1.2s ease-out forwards}
 @keyframes up{to{transform:translateY(-50px);opacity:0}}
@@ -480,6 +481,7 @@ main:focus{outline:none}
 .nf{min-height:80vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:60px}
 .nf-code{font:900 clamp(110px,26vw,300px)/.85 var(--display);letter-spacing:-.06em;background:linear-gradient(120deg,var(--g),var(--b),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
 .nf h1{font:900 clamp(30px,5vw,60px)/1.05 var(--display);letter-spacing:-.04em;margin:18px 0 14px}
+.nf h1{text-wrap:balance}
 .nf p{color:var(--soft);font-size:18px;max-width:52ch;margin:0 0 28px}
 .nf-go{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -567,7 +569,7 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .pc-mansia{--c1:#c084fc;--c2:#ffc94d}
 .pc-article{--c1:#34f5b0;--c2:#5b8cff}
 </style>
-<script src="/assets/site.js?v=17493a3b25" defer></script>
+<script src="/assets/site.js?v=dd291c4bb3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main"><span>Məzmuna keç</span></a>
@@ -637,11 +639,11 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
       <a class="btn magnet" href="https://wa.me/994772172358?text=Salam%20Ziya!%20Sayt%20sifari%C5%9Fi%20il%C9%99%20ba%C4%9Fl%C4%B1%20yaz%C4%B1ram." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6.1C4.9 9.8 9.9 5 16 5s11.1 4.8 11.1 10.8S22.1 26.3 16 26.3zm6.1-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg><span>WhatsApp</span></a>
     </div>
     <div class="nf-langs">
-      <p lang="en">This page doesn't exist or has moved. <a href="/en/">Go to the English home page →</a></p>
-      <p lang="ru">Такой страницы нет или она переехала. <a href="/ru/">Перейти на главную на русском →</a></p>
+      <p lang="en">This page doesn't exist or has moved. <a href="/en/">Go to the English home page →</a></p>
+      <p lang="ru">Такой страницы нет или она переехала. <a href="/ru/">Перейти на главную на русском →</a></p>
     </div>
   </section>
 </main>
-<footer><div class="wrap">© 2026 ayfar · <span>Ziya Əzizov</span> · <a href="tel:+994772172358">+994 77 217 23 58</a> · <span>Bakıda hazırlanıb</span> · <button type="button" class="still-btn" data-still aria-pressed="false"><span>Animasiyaları dayandır</span></button></div></footer>
+<footer><div class="wrap">© <span data-year>2026</span> ayfar · <span>Ziya Əzizov</span> · <a href="tel:+994772172358">+994 77 217 23 58</a> · <span>Bakıda hazırlanıb</span> · <button type="button" class="still-btn" data-still aria-pressed="false"><span>Animasiyaları dayandır</span></button></div></footer>
 </body>
 </html>

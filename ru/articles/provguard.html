@@ -374,6 +374,7 @@ html[data-lang="ru"] .lang .pill{transform:translateX(200%)}
 .hud .cash{color:var(--y);font-size:14px}
 .hud .spd{color:var(--g)}
 .metro .title{position:absolute;left:20px;top:66px;z-index:3;font:900 clamp(26px,4vw,52px)/.9 var(--display);letter-spacing:-.04em;color:#fff;text-shadow:0 0 30px rgba(229,57,74,.6)}
+@media (max-width:520px){.metro .title{font-size:16px;top:60px}}
 .metro .title small{display:block;font:600 10px var(--mono);letter-spacing:.25em;color:#ff8a95;margin-bottom:8px;text-shadow:none}
 .pop-cash{position:absolute;z-index:3;font:700 14px var(--mono);color:var(--y);pointer-events:none;animation:up 1.2s ease-out forwards}
 @keyframes up{to{transform:translateY(-50px);opacity:0}}
@@ -482,6 +483,7 @@ main:focus{outline:none}
 .nf{min-height:80vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:60px}
 .nf-code{font:900 clamp(110px,26vw,300px)/.85 var(--display);letter-spacing:-.06em;background:linear-gradient(120deg,var(--g),var(--b),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
 .nf h1{font:900 clamp(30px,5vw,60px)/1.05 var(--display);letter-spacing:-.04em;margin:18px 0 14px}
+.nf h1{text-wrap:balance}
 .nf p{color:var(--soft);font-size:18px;max-width:52ch;margin:0 0 28px}
 .nf-go{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -569,7 +571,7 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .pc-mansia{--c1:#c084fc;--c2:#ffc94d}
 .pc-article{--c1:#34f5b0;--c2:#5b8cff}
 </style>
-<script src="/assets/site.js?v=17493a3b25" defer></script>
+<script src="/assets/site.js?v=dd291c4bb3" defer></script>
 <style>
 .p-hero{padding-top:120px;padding-bottom:40px}
 .back{display:inline-flex;align-items:center;min-height:32px;gap:8px;font:600 13px var(--mono);color:var(--muted);text-decoration:none;margin-bottom:28px;transition:color .2s,transform .3s}
@@ -588,7 +590,9 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .p-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;padding-top:50px;padding-bottom:60px;align-items:start}
 @media (max-width:900px){.p-grid{grid-template-columns:minmax(0,1fr)}}
 .p-text p{font-size:18.5px;line-height:1.7;color:var(--soft);margin:0 0 20px}
-.p-text p:first-child::first-letter{font:900 3.2em/0.9 var(--display);float:left;margin:6px 10px 0 0;color:var(--c1)}
+/* a lead paragraph; a drop cap cut names in two ("b athshop.az", "M ANSIA") */
+.p-text p:first-child{font-size:21px;line-height:1.6;color:var(--text)}
+@media (max-width:480px){.p-text p:first-child{font-size:19.5px}}
 .p-side{display:grid;gap:16px;position:sticky;top:96px}
 @media (max-width:900px){.p-side{position:static}}
 .metric.big{flex-direction:column;align-items:flex-start;gap:6px;padding:22px}
@@ -614,14 +618,15 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 .p-next b{padding-bottom:.14em;margin-bottom:-.14em}
 
 /* project page title: same vivid, shimmering treatment as on the home page */
-.p-hero h1{background:linear-gradient(100deg,var(--c1) 0%,#fff 28%,var(--c2) 52%,var(--c1) 76%,#fff 100%);background-size:220% 100%;
+.p-hero h1{background:linear-gradient(90deg,var(--c1) 0%,#fff 28%,var(--c2) 60%,var(--c1) 100%);background-size:220% 100%;
   -webkit-background-clip:text;background-clip:text;color:transparent;overflow-wrap:anywhere;
   filter:drop-shadow(0 0 28px color-mix(in srgb,var(--c1) 40%,transparent));animation:nameshine 7s linear infinite}
-@keyframes nameshine{to{background-position:-220% 0}}
+@keyframes nameshine{to{background-position:183.333% 0}}
 @media (prefers-reduced-motion:reduce){.p-hero h1{animation:none}}
 /* side column must shrink on small phones (long metrics like 0.97→0.54 used to push the page wider) */
 .p-side{grid-template-columns:minmax(0,1fr);min-width:0}
 .p-side .metric.big .v{white-space:normal;overflow-wrap:anywhere}
+.p-hero h1,.p-next b,.art h1{text-wrap:balance}
 .p-hero h1{overflow-wrap:normal;word-break:normal;hyphens:none;font-size:clamp(34px,7vw,100px)}
 /* performance: softer, cheaper glow and a slower shimmer on project titles */
 .p-hero h1{filter:drop-shadow(0 0 18px color-mix(in srgb,var(--c1) 30%,transparent));animation-duration:10s}
@@ -833,6 +838,6 @@ body.has-cursor dialog input,body.has-cursor dialog textarea{cursor:text}
 <p>If you are shipping an agent that reads untrusted content and calls tools, I would like to hear how you are handling this. I also run authorised security audits of AI chatbots and agents: <strong>https://ayfar.dev</strong></p></div>
   </article>
 </main>
-<footer><div class="wrap">© 2026 ayfar · <span>Зия Азизов</span> · <a href="tel:+994772172358">+994 77 217 23 58</a> · <span>Сделано в Баку</span> · <button type="button" class="still-btn" data-still aria-pressed="false"><span>Остановить анимацию</span></button></div></footer>
+<footer><div class="wrap">© <span data-year>2026</span> ayfar · <span>Зия Азизов</span> · <a href="tel:+994772172358">+994 77 217 23 58</a> · <span>Сделано в Баку</span> · <button type="button" class="still-btn" data-still aria-pressed="false"><span>Остановить анимацию</span></button></div></footer>
 </body>
 </html>

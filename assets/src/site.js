@@ -63,6 +63,9 @@
     b.addEventListener('click', function(){ root.classList.toggle('still'); store('still', still() ? '1' : '0'); syncStill(); });
   });
 
+  /* ---------- copyright year ---------- */
+  document.querySelectorAll('[data-year]').forEach(function(e){ var y = new Date().getFullYear(); if(y > +e.textContent) e.textContent = y; });
+
   /* ---------- intro: start the hero animations ---------- */
   requestAnimationFrame(function(){ body.classList.add('ready'); });
 
@@ -184,7 +187,7 @@
         el.classList.remove('out'); el.classList.add('pre');
         void el.offsetWidth;
         el.classList.remove('pre');
-      }, 380);
+      }, 190);
     }, 2400);
   });
 
@@ -340,11 +343,12 @@
       var ay = Y(a), by = Y(b);
       if(Math.abs(ay - by) > H / 2 || Math.abs(a.x - b.x) > W / 2){ t.trail = []; return; }
       var x = a.x + (b.x - a.x) * t.p, y = ay + (by - ay) * t.p;
-      t.trail.push([x, y]); if(t.trail.length > 18) t.trail.shift();
+      /* kept without the scroll offset, or a scroll would draw a long vertical streak through the trail */
+      t.trail.push([x, y + off]); if(t.trail.length > 18) t.trail.shift();
       ctx.lineWidth = 2;
       for(var k = 1; k < t.trail.length; k++){
         ctx.strokeStyle = 'rgba(' + t.c + ',' + (k / t.trail.length * .8) + ')';
-        ctx.beginPath(); ctx.moveTo(t.trail[k - 1][0], t.trail[k - 1][1]); ctx.lineTo(t.trail[k][0], t.trail[k][1]); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(t.trail[k - 1][0], t.trail[k - 1][1] - off); ctx.lineTo(t.trail[k][0], t.trail[k][1] - off); ctx.stroke();
       }
       ctx.lineWidth = 1;
       ctx.fillStyle = 'rgba(' + t.c + ',.18)'; ctx.beginPath(); ctx.arc(x, y, 8, 0, 6.283); ctx.fill();
